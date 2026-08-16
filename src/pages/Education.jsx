@@ -8,6 +8,7 @@ function Education() {
       layout="thread"
       label="Education"
       color="var(--accent4)"
+      labelColor="var(--accent4-label)"
       items={education}
       getTileTitle={(e) => e.title}
       getTileMeta={(e) => [e.institution, e.date]}

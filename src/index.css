@@ -10,6 +10,8 @@
   --accent2: #c597be;
   --accent3: #e7bfbf;
   --accent4: #8b76b8;
+  --accent-label: #d6d3f0;
+  --accent4-label: #e0d5f5;
   --card-bg: #ffffff;
   --tile: #c597be;
 
@@ -45,6 +47,8 @@
     --accent2: #514da2;
     --accent3: #a8748a;
     --accent4: #ac95dd;
+    --accent-label: #c597be;
+    --accent4-label: #ac95dd;
     --card-bg: #241f2d;
   }
 }

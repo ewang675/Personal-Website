@@ -38,10 +38,10 @@ function Home() {
       </div>
 
       <div className="threads-grid">
-        <Government />
-        <CsProjects />
-        <PolicyResearch />
         <Education />
+        <Government />
+        <PolicyResearch />
+        <CsProjects />
       </div>
     </>
   )

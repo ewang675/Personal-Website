@@ -9,6 +9,7 @@ function Government() {
       layout="thread"
       label="Government"
       color="var(--accent)"
+      labelColor="var(--accent-label)"
       items={government}
       getTileTitle={(g) => g.company}
       getTileMeta={(g) => [g.role, g.date]}

@@ -10,6 +10,7 @@ function EntryTiles({
   layout = 'grid',
   label,
   color,
+  labelColor,
 }) {
   const [openId, setOpenId] = useState(null)
   const openItem = items.find((item) => item.id === openId)
@@ -24,7 +25,13 @@ function EntryTiles({
       .replace(/[^a-z0-9]+/g, '-')}`
 
     return (
-      <div className="thread-column" style={{ '--thread-color': color }}>
+      <div
+        className="thread-column"
+        style={{
+          '--thread-color': color,
+          '--thread-label-color': labelColor || color,
+        }}
+      >
         <div className="thread-label">
           <span>{label}</span>
         </div>

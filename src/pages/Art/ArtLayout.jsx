@@ -13,8 +13,8 @@ import Photography from './Photography'
 import Readings from './Readings'
 
 const tabs = [
-  { id: 'readings', label: 'Readings', Icon: IconReadings, Component: Readings },
   { id: 'writings', label: 'Writings', Icon: IconWritings, Component: Writings },
+  { id: 'readings', label: 'Readings', Icon: IconReadings, Component: Readings },
   { id: 'drawings', label: 'Drawings', Icon: IconDrawings, Component: Drawings },
   {
     id: 'photography',
@@ -26,7 +26,7 @@ const tabs = [
 ]
 
 function ArtLayout() {
-  const [activeTab, setActiveTab] = useState('readings')
+  const [activeTab, setActiveTab] = useState('writings')
   const Active = tabs.find((t) => t.id === activeTab).Component
 
   return (

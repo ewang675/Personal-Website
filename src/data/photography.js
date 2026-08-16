@@ -6,17 +6,17 @@ export const categories = [
   {
     id: 'college',
     label: 'College',
-    description: 'TODO: write a description for this collection.',
+    description: 'Photos I took of college life.',
   },
   {
     id: 'lion-dance',
     label: 'Lion Dance',
-    description: 'TODO: write a description for this collection.',
+    description: 'I led a lion dancing team at Stanford for two years. This is what it looks like!',
   },
   {
     id: 'travel',
     label: 'Travel',
-    description: 'TODO: write a description for this collection.',
+    description: 'Photos of nature, monuments, and people taken while traveling!',
   },
 ]
 
@@ -24,7 +24,7 @@ const photography = [
   // --- College ---
   {
     id: 'college-home-long-exposure',
-    title: 'Home (long exposure)',
+    title: 'Home',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-home-long-exposure.jpg',
@@ -32,7 +32,7 @@ const photography = [
   },
   {
     id: 'college-locket-shallow-depth-of-field',
-    title: 'Locket (shallow depth of field)',
+    title: 'Locket',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-locket-shallow-depth-of-field.jpg',
@@ -48,7 +48,7 @@ const photography = [
   },
   {
     id: 'college-pink-triangle',
-    title: 'Pink (triangle)',
+    title: 'Pink',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-pink-triangle.jpg',
@@ -56,7 +56,7 @@ const photography = [
   },
   {
     id: 'college-trinkets',
-    title: 'Trinkets (narrow depth of field, triangle)',
+    title: 'Going Out',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image:
@@ -73,7 +73,7 @@ const photography = [
   },
   {
     id: 'college-morning-silhouette',
-    title: 'Morning (Silhouette)',
+    title: 'Morning Silhouette',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-morning-silhouette.jpg',
@@ -81,23 +81,23 @@ const photography = [
   },
   {
     id: 'college-img-0950-2',
-    title: 'TODO: title',
+    title: 'Rays',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-img-0950-2.jpg',
     description: '',
   },
   {
-    id: 'college-img-1161-2',
-    title: 'TODO: title',
+    id: 'Presence',
+    title: 'Presence',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-img-1161-2.jpg',
     description: '',
   },
   {
-    id: 'college-img-6853-2',
-    title: 'TODO: title',
+    id: 'Watching',
+    title: 'Watching',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-img-6853-2.jpg',
@@ -105,7 +105,7 @@ const photography = [
   },
   {
     id: 'college-10',
-    title: 'TODO: title',
+    title: 'Cross',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-10.jpg',
@@ -113,7 +113,7 @@ const photography = [
   },
   {
     id: 'college-11',
-    title: 'TODO: title',
+    title: 'Sweet',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-11.jpg',
@@ -121,7 +121,7 @@ const photography = [
   },
   {
     id: 'college-12',
-    title: 'TODO: title',
+    title: 'Gift',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-12.jpg',
@@ -129,7 +129,7 @@ const photography = [
   },
   {
     id: 'college-13',
-    title: 'TODO: title',
+    title: 'Bookstore',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-13.jpg',
@@ -137,7 +137,7 @@ const photography = [
   },
   {
     id: 'college-14',
-    title: 'TODO: title',
+    title: 'Concert',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-14.jpg',
@@ -145,15 +145,15 @@ const photography = [
   },
   {
     id: 'college-15',
-    title: 'TODO: title',
+    title: 'Sunlight',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-15.jpg',
     description: '',
   },
   {
-    id: 'college-16',
-    title: 'TODO: title',
+    id: 'Crying',
+    title: 'Crying',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-16.jpg',
@@ -161,7 +161,7 @@ const photography = [
   },
   {
     id: 'college-19',
-    title: 'TODO: title',
+    title: 'Skydiving',
     category: 'college',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/College/college-19.jpg',
@@ -179,7 +179,7 @@ const photography = [
   },
   {
     id: 'lion-dance-1',
-    title: 'TODO: title',
+    title: 'Laugh',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-1.jpg',
@@ -187,7 +187,7 @@ const photography = [
   },
   {
     id: 'lion-dance-2',
-    title: 'TODO: title',
+    title: 'Potluck',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-2.jpg',
@@ -195,7 +195,7 @@ const photography = [
   },
   {
     id: 'lion-dance-5',
-    title: 'TODO: title',
+    title: 'Legacy',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-5.jpg',
@@ -203,7 +203,7 @@ const photography = [
   },
   {
     id: 'lion-dance-6',
-    title: 'TODO: title',
+    title: 'Foul Play',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-6.jpg',
@@ -211,7 +211,7 @@ const photography = [
   },
   {
     id: 'lion-dance-7',
-    title: 'TODO: title',
+    title: 'Passenger',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-7.jpg',
@@ -219,7 +219,7 @@ const photography = [
   },
   {
     id: 'lion-dance-8',
-    title: 'TODO: title',
+    title: 'Tail',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-8.jpg',
@@ -227,7 +227,7 @@ const photography = [
   },
   {
     id: 'lion-dance-9',
-    title: 'TODO: title',
+    title: 'Luck',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-9.jpg',
@@ -235,7 +235,7 @@ const photography = [
   },
   {
     id: 'lion-dance-10',
-    title: 'TODO: title',
+    title: 'Drummer',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-10.jpg',
@@ -243,7 +243,7 @@ const photography = [
   },
   {
     id: 'lion-dance-11',
-    title: 'TODO: title',
+    title: 'Hello!',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-11.jpg',
@@ -251,7 +251,7 @@ const photography = [
   },
   {
     id: 'lion-dance-12',
-    title: 'TODO: title',
+    title: 'Heartbeat',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-12.jpg',
@@ -259,7 +259,7 @@ const photography = [
   },
   {
     id: 'lion-dance-13',
-    title: 'TODO: title',
+    title: 'Team',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-13.jpg',
@@ -267,23 +267,23 @@ const photography = [
   },
   {
     id: 'lion-dance-14',
-    title: 'TODO: title',
+    title: 'Heat',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-14.jpg',
     description: '',
   },
   {
-    id: 'lion-dance-15',
-    title: 'TODO: title',
+    id: 'Celebration',
+    title: 'Celebration',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-15.jpg',
     description: '',
   },
   {
-    id: 'lion-dance-16',
-    title: 'TODO: title',
+    id: 'Camaraderie',
+    title: 'Camaraderie',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-16.jpg',
@@ -291,7 +291,7 @@ const photography = [
   },
   {
     id: 'lion-dance-17',
-    title: 'TODO: title',
+    title: 'Instruments',
     category: 'lion-dance',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Lion Dance/lion-dance-17.jpg',
@@ -301,7 +301,7 @@ const photography = [
   // --- Travel ---
   {
     id: 'travel-1',
-    title: 'TODO: title',
+    title: 'Naperville',
     category: 'travel',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Travel/travel-1.jpg',
@@ -309,7 +309,7 @@ const photography = [
   },
   {
     id: 'travel-2',
-    title: 'TODO: title',
+    title: 'Croatia',
     category: 'travel',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Travel/travel-2.jpg',
@@ -317,7 +317,7 @@ const photography = [
   },
   {
     id: 'travel-3',
-    title: 'TODO: title',
+    title: 'San Francisco',
     category: 'travel',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Travel/travel-3.jpg',
@@ -325,7 +325,7 @@ const photography = [
   },
   {
     id: 'travel-4',
-    title: 'TODO: title',
+    title: 'Los Angeles',
     category: 'travel',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Travel/travel-4.jpg',
@@ -333,7 +333,7 @@ const photography = [
   },
   {
     id: 'travel-5',
-    title: 'TODO: title',
+    title: 'Italy',
     category: 'travel',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Travel/travel-5.jpg',
@@ -341,7 +341,7 @@ const photography = [
   },
   {
     id: 'travel-6',
-    title: 'TODO: title',
+    title: 'France',
     category: 'travel',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Travel/travel-6.jpg',
@@ -349,7 +349,7 @@ const photography = [
   },
   {
     id: 'travel-7',
-    title: 'TODO: title',
+    title: 'Botswana',
     category: 'travel',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Travel/travel-7.jpg',
@@ -357,7 +357,7 @@ const photography = [
   },
   {
     id: 'travel-8',
-    title: 'TODO: title',
+    title: 'Zimbabwe',
     category: 'travel',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Travel/travel-8.jpg',
@@ -365,7 +365,7 @@ const photography = [
   },
   {
     id: 'travel-9',
-    title: 'TODO: title',
+    title: 'Turkey',
     category: 'travel',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Travel/travel-9.jpg',
@@ -373,7 +373,7 @@ const photography = [
   },
   {
     id: 'travel-10',
-    title: 'TODO: title',
+    title: 'Croatia',
     category: 'travel',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Travel/travel-10.jpg',
@@ -381,7 +381,7 @@ const photography = [
   },
   {
     id: 'travel-11',
-    title: 'TODO: title',
+    title: 'Palo Alto',
     category: 'travel',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Travel/travel-11.jpg',
@@ -389,7 +389,7 @@ const photography = [
   },
   {
     id: 'travel-12',
-    title: 'TODO: title',
+    title: 'Norway',
     category: 'travel',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Travel/travel-12.jpg',
@@ -397,7 +397,7 @@ const photography = [
   },
   {
     id: 'travel-13',
-    title: 'TODO: title',
+    title: 'Peru',
     category: 'travel',
     date: 'TODO: YYYY-MM-DD',
     image: '/images/photography/Travel/travel-13.jpg',
